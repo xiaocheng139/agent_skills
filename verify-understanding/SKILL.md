@@ -36,6 +36,6 @@ The check is done when every concept in scope has a fresh-problem result that ca
 - **Independent**: correct with no help, or correct on a fresh problem after help (name the help it followed).
 - **With help**: correct after help, and the session ended before a fresh problem.
 - **Not shown**: incorrect on the latest attempt, including a fresh problem after help.
-- **Untested**: not reached in the session.
+- **Untested**: not reached, or skipped before any answer (say which).
 
 End with the one gap most worth studying next. Keep every claim within the cases the session covered.
