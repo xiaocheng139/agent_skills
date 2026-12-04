@@ -20,11 +20,11 @@ This session shows the length of each turn, the tone, the help steps, and the pa
 
 **Child:** Four and three. Seven?
 
-**Agent** _(help step 2: a hint)_: Rex stomps along the top, down one side, along the bottom, and up the other side. That's four sides! How many steps now?
+**Agent** _(help step 2: a hint)_: The garden is four steps long and three steps wide. Rex stomps along the top, down one side, along the bottom, and up the other side. How many steps now?
 
 **Child:** Four plus three plus four plus three. Fourteen!
 
-**Agent** _(praises the thinking, then moves to the second idea)_: Fourteen! You added every side, great thinking. Now Rex wants to cover the inside of his garden with grass squares, each one step by one step. How many squares does he need?
+**Agent** _(praises the thinking, then moves to the second idea)_: Fourteen! You added every side, great thinking. Now Rex wants to cover his garden, four steps long and three steps wide, with grass squares one step on each side. How many squares does he need?
 
 **Child:** Twelve.
 
