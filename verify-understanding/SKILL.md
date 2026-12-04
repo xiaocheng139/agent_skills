@@ -31,11 +31,11 @@ For example, a learner says "p = 0.03 means a 3% chance the null hypothesis is t
 
 ## Report the evidence
 
-The check is done when every concept in scope has a fresh-problem result that came after the last help on it (pass or fail), or when the learner says stop. Then report each concept with one grade and the learner's own words or output as evidence:
+The check is done when every concept in scope has a fresh-problem result that came after the last help on it (pass or fail), or when the learner says stop. Then report each concept with one grade, set by the learner's latest answer on it, and the learner's own words or output as evidence:
 
 - **Independent**: correct with no help, or correct on a fresh problem after help (name the help it followed).
-- **With help**: correct only with a narrower question, hint, or explanation.
-- **Not shown**: still incorrect on the fresh problem.
+- **With help**: correct after help, and the session ended before a fresh problem.
+- **Not shown**: incorrect on the latest attempt, including a fresh problem after help.
 - **Untested**: not reached in the session.
 
 End with the one gap most worth studying next. Keep every claim within the cases the session covered.

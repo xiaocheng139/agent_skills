@@ -36,13 +36,12 @@ This session shows the process and the strictness to match: one question per mes
 
 **Learner:** No. CAP only applies during a partition. The stale reads come from a speed choice: the system does not wait for the copy to finish.
 
-**Agent** _(fresh problem for idea 2)_: During a partition, a system lets every node answer reads. Nodes on the small side answer from the last state they know. Is it CAP-available? Is it CAP-consistent?
+**Agent** _(fresh problem for idea 2)_: During a partition, every node accepts every read and write. Nodes on the small side store writes locally and answer reads from the last state they know. Is it CAP-available? Is it CAP-consistent?
 
-**Learner:** Available, because every node that has not failed answers. Not consistent, because a read on the small side can miss a write that already finished on the big side.
+**Learner:** Available, because every node that has not failed answers every request. Not consistent, because a read on the small side can miss a write that already finished on the big side.
 
 ## Report
 
 - **When the trade-off applies: Independent** (after a narrower question). First answer: "CAP says pick two." On the fresh problem: "CAP only applies during a partition. The stale reads come from a speed choice."
-- **What "available" means in CAP: Independent** (after a hint). First answer: "Yes. Most clients still get served." On the fresh problem: "Available, because every node that has not failed answers."
-- **What "consistent" means in CAP (linearizability): Untested.** The learner used the idea correctly once but did not define it.
-- **Next:** what C means in CAP, and how it differs from the C in ACID.
+- **What "available" means in CAP: Independent** (after a hint). First answer: "Yes. Most clients still get served." On the fresh problem: "Available, because every node that has not failed answers every request."
+- **Next:** what C means in CAP, and how it differs from the C in ACID. The session covered one use of CAP consistency on the second fresh problem, not its definition.
