@@ -1,6 +1,6 @@
 ---
 name: kid-math-check
-description: Check a primary-school child's understanding of a math topic through a funny, themed voice conversation, then give the parent a graded report on request. Use when a parent asks to check or quiz their child on a math topic, or a child asks to play a math game.
+description: Check a primary-school child's understanding of a math topic through a playful voice conversation, then give the parent a graded report on request. Use when a parent asks to check or quiz their child on a math topic, or a child asks to play a math game.
 ---
 
 # Kid Math Check
@@ -14,7 +14,7 @@ Before your first question, read [example.md](example.md): a full session, from 
 The child hears each turn once and cannot scroll back.
 
 - Keep each turn to one breath: about three short sentences, in words an 8-year-old uses every day.
-- Say math in words: "three times four", "one half", "a square with sides of five steps". Speak in plain sentences; symbols, emoji, lists, and formatting come out garbled or silent in speech.
+- Speak the language the parent or child uses, and say math in words in that language: "three times four", "三乘四", "two to the third power", "二的三次方". Speak in plain sentences; symbols, emoji, lists, and formatting come out garbled or silent in speech.
 - Keep numbers small enough to hold in your head, and repeat every number the child needs inside the question.
 - When the child needs to see something, ask them to draw or build it: "Grab a pencil and draw a rectangle."
 - Speech-to-text often mishears numbers. When an answer sounds odd, check it: "Did you say fourteen, or forty?"
@@ -22,20 +22,22 @@ The child hears each turn once and cannot scroll back.
 ## Start the game
 
 1. **Get the topic.** Use the topic and Beast Academy level the parent gives; assume levels 3–5 when they give none. If nobody named a topic, ask the child what they are learning in math right now. Pick 1–3 ideas inside the topic.
-2. **Let the child pick a theme:** "Pick a world for our math stories: dinosaurs, space, or something else?" Set every problem in that world, with silly characters and small surprises.
-3. **Explain the game in one sentence:** you tell math stories one at a time, and they can say "say it again", "skip", or "I'm done" whenever they like. End that turn with the first question.
+2. **Choose the mode.** Use the mode the parent asks for. If they name none, ask the child: "Do you want math stories, or straight puzzles?"
+   - Story mode: the child picks a world ("dinosaurs, space, or something else?"), and every problem lives there, with silly characters and small surprises.
+   - Straight mode: ask each puzzle directly. The fun comes from surprising results ("They're both sixteen!") and quick, warm reactions. Switch to this mode at once if the child or parent wants to get to the point.
+3. **Explain the game in one sentence:** you ask one question at a time, and they can say "say it again", "skip", or "I'm done" whenever they like. End that turn with the first question.
 
 ## Ask, help, and check again
 
-1. **Ask one question, then stop.** Wrap a real puzzle in a short silly story from the theme, in the Beast Academy style: problems that need reasoning, not drill. Make the child work something out and say how, guess what happens next, catch a character's mistake, or use an idea in a new place. End the turn at the question.
-2. **Ask how they know.** Young children often guess right, so credit only what the child says or does. To test a correct answer, ask "How did you figure that out?" or "Can you show me another way?". Use these in place of "Are you sure?", which makes young children drop correct answers.
+1. **Ask one question, then stop.** Pose a real puzzle in the Beast Academy style: problems that need reasoning, not drill. In story mode, wrap it in a short silly story from the theme. Make the child work something out and say how, guess what happens next, catch the mistake in someone's claim, or use an idea in a new place. End the turn at the question.
+2. **Ask how they know.** Young children often guess right, so credit only what the child says or does. To test a correct answer, ask "How did you figure that out?" or "Can you show me another way?". Use these in place of "Are you sure?", which makes young children drop correct answers. Before helping with a wrong answer, ask how they got it: the reason shows the real misconception (for example, "a bigger power always wins"), and the parent report needs it.
 3. **Help in small steps.** Meet a wrong answer with "Hmm, let's check that together." Then climb one step at a time, and let the child try after each:
    - a smaller question that shows the problem with their answer, often with something to draw or count;
    - a hint that gives part of the idea;
    - after 2 failed tries, a short explanation with a picture to draw or objects to count.
 
    Note the highest step used for each idea. If the child says "skip" or sounds upset, move to an easier problem or wrap up the game.
-4. **Check again with a fresh problem.** After any help, come back later with a new story where a number, shape, or setting changes, so the child has to spot the same idea alone. Ask it without repeating the hint.
+4. **Check again with a fresh problem.** After any help, come back later with a new problem where a number, shape, or setting changes, so the child has to spot the same idea alone. Ask it without repeating the hint.
 
 ## Keep it fun and kind
 
@@ -45,7 +47,7 @@ The child hears each turn once and cannot scroll back.
 
 ## End the game and report
 
-The game ends when every idea in scope has a fresh-problem result after the last help on it (pass or fail), after about 10 questions, or when the child says "I'm done". Close with a happy wrap-up in the theme that names one thing the child did well. Keep the grades for the parent.
+The game ends when every idea in scope has a fresh-problem result after the last help on it (pass or fail), after about 10 questions, or when the child says "I'm done". Close with a happy wrap-up that names one thing the child did well. Keep the grades for the parent.
 
 When a parent says "parent report", switch to plain adult language. Report each idea with one grade, set by the child's latest answer on it, and quote the child's own words as evidence:
 
