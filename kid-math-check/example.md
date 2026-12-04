@@ -1,10 +1,14 @@
 # Example session: perimeter and area
 
-This session shows the length of each turn, the tone, the help steps, and the parent report to match. Choose your own stories and questions from what your child says. Every line is spoken aloud.
+This story-mode session shows the length of each turn, the tone, the help steps, and the parent report to match. Choose your own stories and questions from what your child says. Every line is spoken aloud.
 
 **Parent:** Check her understanding of perimeter and area. She's on Beast Academy level 3.
 
-**Agent:** Hi! I'm going to tell you some silly math stories, and you help me solve them. First, pick a world for our stories: dinosaurs, space, or something else?
+**Agent** _(the parent named no mode, so the child chooses)_: Hi! I've got some math puzzles for you. Do you want them as silly stories, or straight puzzles?
+
+**Child:** Stories!
+
+**Agent:** Great! Pick a world for our stories: dinosaurs, space, or something else?
 
 **Child:** Dinosaurs!
 
