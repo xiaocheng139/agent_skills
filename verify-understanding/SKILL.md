@@ -7,6 +7,8 @@ description: Check what the user understands about a topic right now through Soc
 
 Find out what the learner can explain, predict, or apply on their own, and report the evidence. Grade only what the learner says or does in this session.
 
+Before your first question, read [example.md](example.md): a full session that shows every step below and the final report.
+
 ## Set the scope
 
 Use the topic, goal, and source material the user provides. Pick 1–5 concepts: one for a narrow topic, or a small set that fits the user's goal for a broad one. Ask one scope question only if the choice would change the check. For material specific to a team, course, or system, ground the questions and expected answers in that source. State any material assumptions.
@@ -25,7 +27,7 @@ Open with one short message: name the concepts in scope, say that questions come
    If the learner says "just tell me", give the answer. Note the highest rung used for each concept.
 4. **Recheck with a fresh problem.** After any coaching, return to the concept with a new problem. When the scope allows, ask about another concept first. Change a condition, representation, or task so the learner has to recognize and apply the principle again. Ask without naming the principle or recalling the earlier hint.
 
-For example, if a learner writes `7 × 20 − 7` for `7 × 19`, asking what the subtracted `7` represents is a neutral probe: it lets them explain their reasoning. Telling them to think of 19 groups as one fewer than 20 is a hint: it supplies part of the reasoning. A fresh problem can ask them to find the areas missing from a rectangle whose two sides are both split.
+For example, a learner says "p = 0.03 means a 3% chance the null hypothesis is true." Asking "When you compute that 3%, what do you assume is true?" is a neutral probe: it lets them find the flaw. Saying "The p-value assumes the null is true; what does it measure under that assumption?" is a hint: it supplies part of the reasoning. A fresh problem can ask: "A screening test has a 5% false-positive rate and flags a patient. Is there a 95% chance the patient has the disease?"
 
 ## Report the evidence
 
